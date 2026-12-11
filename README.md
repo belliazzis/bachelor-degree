@@ -1,6 +1,6 @@
 # 3D SAR Tomography Reconstruction in Urban Environments
 
-This repository contains the code and experiments that are part of my Bachelor's thesis, **"Techniques for 3D SAR Tomography in Urban Environments"**, which objective was to compares different techniques for reconstructing the **vertical reflectivity profile** of urban scenes from multi-baseline Synthetic Aperture Radar (SAR) data.
+This repository contains the code and experiments that are part of my Bachelor's thesis, **"Techniques for 3D SAR Tomography in Urban Environments"**, which objective was to compare different techniques for reconstructing the **vertical reflectivity profile** of urban scenes from multi-baseline Synthetic Aperture Radar (SAR) data.
 
 The reconstruction methods considered are:
 
