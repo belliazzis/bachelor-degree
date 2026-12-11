@@ -134,10 +134,6 @@ An important limitation is represented by **shadowed areas**. Since the radar si
 
 ---
 
-## Repository Structure
-
----
-
 ## Data Availability
 
 The repository contains the code used to perform the experiments and generate the presented results.
